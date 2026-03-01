@@ -15,14 +15,14 @@
  <h3 align="left">Connect with me:</h3>  
 <p align="left"><a href="https://github.com/ParthSharma-2" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.linkedin.com/in/parth-sharma-work" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a></p>
 
-  <h3 align="left">I build data-driven systems, manage data pipelines, predicts future trends using ML models and interactive notebooks. I’m into automation, agent experiments, Gen AI and creating delightful dev experiences.
+  <h3 align="left">I build data-driven systems, manage data pipelines, predicts future trends using ML models and interactive notebooks. I’m into automation, agent experiments, Generative AI and creating delightful dev experiences.
 <ol>
 </ol>
 <ul>
-<li> 🔭 Currently: building tooling and analytics projects
+<li> 🔭 Currently: building machine learning and analytics projects
 <li> 🌱 Learning: advanced Python patterns, TypeScript, and agent design
 <li> 👯 Open to: collaboration, mentorship, and interesting freelance work
-<li> ⚡ Fun: coffee, solving puzzles, and short hikes
+<li> ⚡ Fun: coffee, solving puzzles, and long walks
 </li>
 </ul>
 </h3> 
@@ -38,13 +38,13 @@
 <div style="display: flex; flex-wrap: wrap; gap: 4px; justify-content: center;"><img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=javascript" height="40" alt="JavaScript" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=typescript" height="40" alt="TypeScript" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=bash" height="40" alt="Bash" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=react" height="40" alt="React" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=express" height="40" alt="Express" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=postgresql" height="40" alt="PostgreSQL" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="Firebase" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=dynamodb" height="40" alt="DynamoDB" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=tensorflow" height="40" alt="TensorFlow" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="PyTorch" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=opencv" height="40" alt="OpenCV" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=aws" height="40" alt="AWS" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VSCode" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=pycharm" height="40" alt="PyCharm" style="margin-right: 4px"></div>
 
   <h3 align="left">GitHub Stats</h3> 
+## 📊 GitHub Stats
 
-<p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ParthSharma-2&theme=default&cache_seconds=1800&border_radius=4&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&line_height=25" alt="GitHub stats Card" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs?username=ParthSharma-2&theme=default&cache_seconds=1800&border_radius=4&hide_title=false&layout=compact&langs_count=5&card_width=400&hide_progress=false" alt="GitHub top-langs Card" />
+<h3><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30">&nbsp; GitHub Analytics</h3>
+<p align="center">
+    <!-- <img height="200em" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gaurang-Khator&theme=gruvbox" /> -->
+    <img height="250em" src="https://github-readme-activity-graph.vercel.app/graph?username=ParthSharma-2&theme=react-dark"/>
+    <img height="200em" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParthSharma-2&theme=gruvbox" />
+    <img height="200em" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ParthSharma-2&theme=gruvbox" />
+
 </p>
-
-<p align="left">
-  <img width="48%" src="https://streak-stats.demolab.com/?user=ParthSharma-2&theme=default&hide_border=false&border_radius=4.5&date_format=M+j%5B%2C+Y%5D&mode=daily&disable_animations=false&hide_total_contributions=false&hide_current_streak=false&hide_longest_streak=false&exclude_days=&locale=en&card_height=200" alt="GitHub streak Card" />
-</p>
-
