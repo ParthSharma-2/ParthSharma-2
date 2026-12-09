@@ -1,50 +1,102 @@
-![👋 Hi, My name is Parth Sharma](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c83c004e-1370-4756-88e5-4071de797088/dgdq8br-09cc7ad6-a021-47a5-b0e0-917b12b0f7a7.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2M4M2MwMDRlLTEzNzAtNDc1Ni04OGU1LTQwNzFkZTc5NzA4OFwvZGdkcThici0wOWNjN2FkNi1hMDIxLTQ3YTUtYjBlMC05MTdiMTJiMGY3YTcuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.tqRMtE-b2QiI2nnefNxSDMJvZCcYqFmq2ccg_Xfzqb8)
-
-![Profile views](https://komarev.com/ghpvc/?username=ParthSharma-2&label=Profile%20views&color=0e75b6&style=flat)
-
-<div id="toc">
-  <ul align="center" style="list-style: none">
-    <summary>
-      <h1>
-        👋 Hi, My name is Parth Sharma
-      </h1>
-    </summary>
-  </ul>
-</div>
-
- <h3 align="left">Connect with me:</h3>  
-<p align="left"><a href="https://github.com/ParthSharma-2" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.linkedin.com/in/parth-sharma-work" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a></p>
-
-  <h3 align="left">I build data-driven systems, manage data pipelines, predicts future trends using ML models and interactive notebooks. I’m into automation, agent experiments, Generative AI and creating delightful dev experiences.
-<ol>
-</ol>
-<ul>
-<li> 🔭 Currently: building machine learning and analytics projects
-<li> 🌱 Learning: advanced Python patterns, TypeScript, and agent design
-<li> 👯 Open to: collaboration, mentorship, and interesting freelance work
-<li> ⚡ Fun: coffee, solving puzzles, and long walks
-</li>
-</ul>
-</h3> 
-
- <h3 align="left">Rapid Fire</h3> 
-
-- 💼 I'm currently working on: 💻 Developing an AI-Based Cybersecurity Framework for Quantum-Resistant Smart Infrastructure
-- 🌱 I'm currently learning: 📚 Exploring the working of LLM 
-- 💬 Ask me about: 💡 Python, SQL, Machine Learning, Generative AI, JavaScript, React, Node.js, MongoDB, and RESTful APIs
-
-  <h3 align="center">Skills</h3> 
-
-<div style="display: flex; flex-wrap: wrap; gap: 4px; justify-content: center;"><img src="https://skillicons.dev/icons?i=python" height="40" alt="Python" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=javascript" height="40" alt="JavaScript" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=typescript" height="40" alt="TypeScript" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=bash" height="40" alt="Bash" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=react" height="40" alt="React" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=express" height="40" alt="Express" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=postgresql" height="40" alt="PostgreSQL" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="Firebase" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=dynamodb" height="40" alt="DynamoDB" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=tensorflow" height="40" alt="TensorFlow" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="PyTorch" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=opencv" height="40" alt="OpenCV" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=aws" height="40" alt="AWS" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VSCode" style="margin-right: 4px"> <img src="https://skillicons.dev/icons?i=pycharm" height="40" alt="PyCharm" style="margin-right: 4px"></div>
-
-  <h3 align="left">GitHub Stats</h3> 
-## 📊 GitHub Stats
-
-<h3><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30">&nbsp; GitHub Analytics</h3>
 <p align="center">
-    <!-- <img height="200em" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gaurang-Khator&theme=gruvbox" /> -->
-    <img height="250em" src="https://github-readme-activity-graph.vercel.app/graph?username=ParthSharma-2&theme=react-dark"/>
-    <img height="200em" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParthSharma-2&theme=gruvbox" />
-    <img height="200em" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ParthSharma-2&theme=gruvbox" />
+  <img src="./assets/banner.png" alt="Parth Sharma - AI Systems, LLM Inference, Agent Infrastructure" width="100%" />
+</p>
 
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+low-latency+voice+and+multi-agent+AI+systems;Contributing+to+vLLM+model+loading+and+inference+internals;Shipping+FastAPI%2C+RAG+pipelines%2C+and+production+ML+infra" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ParthSharma-2"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/parth-sharma-work"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ParthSharma-2&label=Profile+Views&color=0ea5e9&style=for-the-badge" height="28" alt="Profile views" />
+</p>
+
+---
+
+### About Me
+
+I'm an AI systems and ML infrastructure builder focused on what happens when LLM prototypes hit real traffic: latency budgets, voice streaming over telephony, checkpoint validation, and predictable multi-agent workflows.
+
+- **Currently:** Working on LLM inference internals and production agent pipelines (including an open PR in [`vllm-project/vllm#73106`](https://github.com/vllm-project/vllm/pull/73106) fixing unquantized weight-loading validation).
+- **Building with:** Python, FastAPI, PyTorch, LangGraph, Pipecat, Qdrant/ChromaDB, PostgreSQL, and Docker.
+- **Open to:** AI/ML Systems Engineering roles, open-source collaboration, and hard infrastructure problems.
+
+---
+
+### Open-Source Contributions
+
+- **[`vllm-project/vllm` PR #73106](https://github.com/vllm-project/vllm/pull/73106)** *(under review, fixes [#73091](https://github.com/vllm-project/vllm/issues/73091))*: Fixed `DefaultModelLoader.track_weights_loading` silently exempting unquantized linear-layer parameters from missing-weight checks, updated `as_seq_cls_model` to record `score.bias` in `loaded_weights`, and added regression tests.
+
+---
+
+### Flagship Projects *(click to expand)*
+
+<details open>
+<summary><strong>1. VoiceRAG-Telephony</strong> : Real-time multilingual Voice AI agent over Twilio</summary>
+<br />
+
+- **Problem:** Voice agents break down fast when ASR, RAG retrieval, LLM inference, and TTS add up to noticeable conversational lag.
+- **Stack:** Pipecat, Deepgram, Groq, ElevenLabs, Qdrant, Twilio.
+- **Repo:** [`ParthSharma-2/VoiceRAG-Telephony`](https://github.com/ParthSharma-2/VoiceRAG-Telephony)
+
+</details>
+
+<details>
+<summary><strong>2. ml-inference-platform</strong> : Production ML model serving service</summary>
+<br />
+
+- **Focus:** End-to-end model serving built with FastAPI, PostgreSQL, Alembic migrations, Docker, automated tests, and CI/CD.
+- **Repo:** [`ParthSharma-2/ml-inference-platform`](https://github.com/ParthSharma-2/ml-inference-platform)
+
+</details>
+
+<details>
+<summary><strong>3. Finsight-AI</strong> : Multi-agent financial research &amp; RAG platform</summary>
+<br />
+
+- **Focus:** Multi-agent financial intelligence using LangGraph, Groq LLM, ChromaDB RAG, and yFinance, deployed on AWS EC2 to compare stocks and query custom research docs.
+- **Repo:** [`ParthSharma-2/Finsight-AI`](https://github.com/ParthSharma-2/Finsight-AI)
+
+</details>
+
+<details>
+<summary><strong>4. SRE-Incident-Triage-Runbook-Agent</strong> : Automated incident triage &amp; runbook execution</summary>
+<br />
+
+- **Focus:** Agentic workflow for triaging production incidents and matching them against operational runbooks.
+- **Repo:** [`ParthSharma-2/SRE-Incident-Triage-Runbook-Agent`](https://github.com/ParthSharma-2/SRE-Incident-Triage-Runbook-Agent)
+
+</details>
+
+<details>
+<summary><strong>5. Gravitas &amp; BTC-Options-Straddle</strong> : Quantitative &amp; systems experiments</summary>
+<br />
+
+- **Gravitas:** [`ParthSharma-2/Gravitas`](https://github.com/ParthSharma-2/Gravitas)
+- **BTC-Options-Straddle:** [`ParthSharma-2/BTC-Options-Straddle`](https://github.com/ParthSharma-2/BTC-Options-Straddle)
+
+</details>
+
+---
+
+### Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,bash,pytorch,tensorflow,fastapi,postgres,mysql,docker,aws,react,nodejs,express,dynamodb,firebase,opencv,git&perline=9" alt="Tech Stack" />
+</p>
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img height="210" src="https://github-readme-activity-graph.vercel.app/graph?username=ParthSharma-2&bg_color=0d1117&color=38bdf8&line=34d399&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ParthSharma-2&theme=github_dark" alt="GitHub Stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ParthSharma-2&theme=github_dark" alt="Top Languages" />
 </p>
